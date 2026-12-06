@@ -1,7 +1,6 @@
 # ACORN: Label-free change fusion for longitudinal imaging with missing modalities
 
 Code for the paper *ACORN: Label-free change fusion for longitudinal imaging with missing modalities*
-(Chuangqi Li, Ziyu Liu, Jingyi Zhai, Yanpeng Wang, Zijun Sun).
 
 Follow-up imaging often acquires different sources at different visits, as when contrast is withheld. The difference
 of two measurements by an any-subset fusion network then mixes disease change with source change. Measuring each visit
