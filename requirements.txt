@@ -1,0 +1,22 @@
+# Training and evaluation (used: Python 3.12, torch 2.11.0, MONAI 1.6.1; test-set evaluation: Python 3.11.5,
+# torch 2.5.1+cu121, MONAI 1.5.2)
+torch>=2.5
+monai>=1.5
+nibabel
+SimpleITK
+scikit-image
+pyyaml
+
+# Change-fusion analysis (used: Python 3.11.18, numpy 2.4.6, pandas 3.1.0, scipy 1.17.1)
+numpy
+pandas
+scipy
+scikit-learn
+
+# Figures
+matplotlib
+Pillow
+fontTools
+
+# Optional, only for backbones registered in src/anvs/models that the paper does not use:
+# safetensors, sam2, dinov2, dinov3
