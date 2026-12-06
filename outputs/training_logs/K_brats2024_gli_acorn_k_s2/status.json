@@ -1,0 +1,45 @@
+{
+ "state": "done",
+ "epoch": 80,
+ "total_epochs": 80,
+ "started": "2026-11-10T09:25:20Z",
+ "updated": "2026-11-11T11:15:16Z",
+ "exp_id": "K_brats2024_gli_acorn_k_s2",
+ "name": "acorn_k_s2 on brats2024_gli (seed 2027)",
+ "best": {
+  "val_dice": 0.5888714059503566,
+  "val_dice_full": 0.7536307559606534,
+  "val_dice_WT": 0.860540909707518,
+  "val_dice_TC": 0.6938593263230299,
+  "val_dice_ET": 0.7064920318514124,
+  "val_dice_singles": 0.4642345446883866,
+  "val_dice_min_subset": 0.3818856475274437,
+  "val_n_subsets": 15.0,
+  "val_hd95": 15.1799318888144,
+  "val_dice_rot": 0.5992667536195615,
+  "epoch": 76
+ },
+ "xinput": {},
+ "config": {
+  "exp_id": "K_brats2024_gli_acorn_k_s2",
+  "name": "acorn_k_s2 on brats2024_gli (seed 2027)",
+  "family": "novel",
+  "parent_id": null,
+  "hypothesis_zh": "",
+  "hypothesis_en": "ACORN-K: native-grid K-family TANDEM backbone (one encoder per family, pairwise WSA warps onto the reference grid, FusionBlockK) trained with cross-input distillation generalised to K: teacher = all available families, student withholds a uniform non-empty proper subset (p 0.75)",
+  "model": {
+   "name": "tandem_k"
+  },
+  "data": {
+   "dataset": "brats2024_gli",
+   "mode": "kfam_native"
+  },
+  "train": {
+   "epochs": 80,
+   "lr": 0.0003,
+   "optimizer": "adamw",
+   "schedule": "cosine",
+   "seed": 2027
+  }
+ }
+}

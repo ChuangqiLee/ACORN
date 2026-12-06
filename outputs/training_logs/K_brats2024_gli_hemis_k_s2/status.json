@@ -1,0 +1,45 @@
+{
+ "state": "done",
+ "epoch": 80,
+ "total_epochs": 80,
+ "started": "2026-11-08T20:34:16Z",
+ "updated": "2026-11-09T07:09:44Z",
+ "exp_id": "K_brats2024_gli_hemis_k_s2",
+ "name": "hemis_k_s2 on brats2024_gli (seed 2027)",
+ "best": {
+  "val_dice": 0.5763026688527638,
+  "val_dice_full": 0.7369155111219666,
+  "val_dice_WT": 0.8437251718899794,
+  "val_dice_TC": 0.6761333302624347,
+  "val_dice_ET": 0.6908880312134857,
+  "val_dice_singles": 0.453583659874788,
+  "val_dice_min_subset": 0.3634175871558459,
+  "val_n_subsets": 15.0,
+  "val_hd95": 11.272517972358957,
+  "val_dice_rot": 0.6156290467958897,
+  "epoch": 80
+ },
+ "xinput": {},
+ "config": {
+  "exp_id": "K_brats2024_gli_hemis_k_s2",
+  "name": "hemis_k_s2 on brats2024_gli (seed 2027)",
+  "family": "baseline",
+  "parent_id": null,
+  "hypothesis_zh": "",
+  "hypothesis_en": "HeMIS (U-HeMIS) with its native uniform random-subset regime over the 2^K - 1 subsets",
+  "model": {
+   "name": "hemis_unet"
+  },
+  "data": {
+   "dataset": "brats2024_gli",
+   "mode": "kfam_resampled"
+  },
+  "train": {
+   "epochs": 80,
+   "lr": 0.0003,
+   "optimizer": "adamw",
+   "schedule": "cosine",
+   "seed": 2027
+  }
+ }
+}

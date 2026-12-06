@@ -1,0 +1,45 @@
+{
+ "state": "done",
+ "epoch": 56,
+ "total_epochs": 80,
+ "started": "2026-11-09T07:45:05Z",
+ "updated": "2026-11-09T10:20:57Z",
+ "exp_id": "K_brats2024_gli_unet_k_full",
+ "name": "unet_k_full on brats2024_gli (seed 2026)",
+ "best": {
+  "val_dice": 0.3726189878512594,
+  "val_dice_full": 0.7570274363632095,
+  "val_dice_WT": 0.8431855357365728,
+  "val_dice_TC": 0.713485915677794,
+  "val_dice_ET": 0.7144108576752617,
+  "val_dice_singles": 0.13297572068027053,
+  "val_dice_min_subset": 0.008981634276166741,
+  "val_n_subsets": 15.0,
+  "val_hd95": 23.580917561560387,
+  "val_dice_rot": 0.3723531905186809,
+  "epoch": 36
+ },
+ "xinput": {},
+ "config": {
+  "exp_id": "K_brats2024_gli_unet_k_full",
+  "name": "unet_k_full on brats2024_gli (seed 2026)",
+  "family": "baseline",
+  "parent_id": null,
+  "hypothesis_zh": "",
+  "hypothesis_en": "Full-set-only 3D U-Net: no subset dropout in training; withheld families zeroed only at evaluation",
+  "model": {
+   "name": "unet3d_aniso"
+  },
+  "data": {
+   "dataset": "brats2024_gli",
+   "mode": "kfam_resampled"
+  },
+  "train": {
+   "epochs": 80,
+   "lr": 0.0003,
+   "optimizer": "adamw",
+   "schedule": "cosine",
+   "seed": 2026
+  }
+ }
+}

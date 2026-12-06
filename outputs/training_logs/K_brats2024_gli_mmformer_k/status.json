@@ -1,0 +1,46 @@
+{
+ "state": "done",
+ "epoch": 80,
+ "total_epochs": 80,
+ "started": "2026-11-09T21:47:47Z",
+ "updated": "2026-11-10T07:37:33Z",
+ "early_stopped": false,
+ "exp_id": "K_brats2024_gli_mmformer_k",
+ "name": "mmformer_k on brats2024_gli (seed 2026)",
+ "best": {
+  "val_dice": 0.6052934011056007,
+  "val_dice_full": 0.7554056579143301,
+  "val_dice_WT": 0.8590244160005287,
+  "val_dice_TC": 0.7015252425231662,
+  "val_dice_ET": 0.7056673152192953,
+  "val_dice_singles": 0.4949723534012631,
+  "val_dice_min_subset": 0.417349316307438,
+  "val_n_subsets": 15.0,
+  "val_hd95": 13.66756367208465,
+  "val_dice_rot": 0.6420152592962494,
+  "epoch": 64
+ },
+ "xinput": {},
+ "config": {
+  "exp_id": "K_brats2024_gli_mmformer_k",
+  "name": "mmformer_k on brats2024_gli (seed 2026)",
+  "family": "baseline",
+  "parent_id": null,
+  "hypothesis_zh": "",
+  "hypothesis_en": "mmFormer (K x N tokens in the inter-modal transformer) with its native random-subset regime",
+  "model": {
+   "name": "mmformer"
+  },
+  "data": {
+   "dataset": "brats2024_gli",
+   "mode": "kfam_resampled"
+  },
+  "train": {
+   "epochs": 80,
+   "lr": 0.0003,
+   "optimizer": "adamw",
+   "schedule": "cosine",
+   "seed": 2026
+  }
+ }
+}

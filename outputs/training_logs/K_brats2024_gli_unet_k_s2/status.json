@@ -1,0 +1,45 @@
+{
+ "state": "done",
+ "epoch": 80,
+ "total_epochs": 80,
+ "started": "2026-11-08T20:46:11Z",
+ "updated": "2026-11-09T07:07:55Z",
+ "exp_id": "K_brats2024_gli_unet_k_s2",
+ "name": "unet_k_s2 on brats2024_gli (seed 2027)",
+ "best": {
+  "val_dice": 0.5824605979552532,
+  "val_dice_full": 0.7543396496869977,
+  "val_dice_WT": 0.8488171896183828,
+  "val_dice_TC": 0.7051248225980081,
+  "val_dice_ET": 0.7090769368446019,
+  "val_dice_singles": 0.4528815268937693,
+  "val_dice_min_subset": 0.3749881876045653,
+  "val_n_subsets": 15.0,
+  "val_hd95": 12.098602519660101,
+  "val_dice_rot": 0.6029941437744616,
+  "epoch": 64
+ },
+ "xinput": {},
+ "config": {
+  "exp_id": "K_brats2024_gli_unet_k_s2",
+  "name": "unet_k_s2 on brats2024_gli (seed 2027)",
+  "family": "baseline",
+  "parent_id": null,
+  "hypothesis_zh": "",
+  "hypothesis_en": "Dropout 3D U-Net (K channels resampled onto the reference grid, uniform subset dropout, one sigmoid per region)",
+  "model": {
+   "name": "unet3d_aniso"
+  },
+  "data": {
+   "dataset": "brats2024_gli",
+   "mode": "kfam_resampled"
+  },
+  "train": {
+   "epochs": 80,
+   "lr": 0.0003,
+   "optimizer": "adamw",
+   "schedule": "cosine",
+   "seed": 2027
+  }
+ }
+}

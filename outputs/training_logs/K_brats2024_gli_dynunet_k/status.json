@@ -1,0 +1,46 @@
+{
+ "state": "done",
+ "epoch": 80,
+ "total_epochs": 80,
+ "started": "2026-11-08T15:23:27Z",
+ "updated": "2026-11-08T19:18:49Z",
+ "early_stopped": false,
+ "exp_id": "K_brats2024_gli_dynunet_k",
+ "name": "dynunet_k on brats2024_gli (seed 2026)",
+ "best": {
+  "val_dice": 0.5690934853946873,
+  "val_dice_full": 0.7239566232798585,
+  "val_dice_WT": 0.8408210180348227,
+  "val_dice_TC": 0.6637178083502326,
+  "val_dice_ET": 0.6673310434545203,
+  "val_dice_singles": 0.4478751388690618,
+  "val_dice_min_subset": 0.375602547133294,
+  "val_n_subsets": 15.0,
+  "val_hd95": 14.539160922516817,
+  "val_dice_rot": 0.5834603976868198,
+  "epoch": 68
+ },
+ "xinput": {},
+ "config": {
+  "exp_id": "K_brats2024_gli_dynunet_k",
+  "name": "dynunet_k on brats2024_gli (seed 2026)",
+  "family": "baseline",
+  "parent_id": null,
+  "hypothesis_zh": "",
+  "hypothesis_en": "nnU-Net-like DynUNet (plan from the dataset spacing), uniform subset dropout; uniform budget (AdamW 3e-4)",
+  "model": {
+   "name": "dynunet"
+  },
+  "data": {
+   "dataset": "brats2024_gli",
+   "mode": "kfam_resampled"
+  },
+  "train": {
+   "epochs": 80,
+   "lr": 0.0003,
+   "optimizer": "adamw",
+   "schedule": "cosine",
+   "seed": 2026
+  }
+ }
+}

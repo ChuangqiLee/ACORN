@@ -1,0 +1,45 @@
+{
+ "state": "done",
+ "epoch": 20,
+ "total_epochs": 20,
+ "started": "2026-11-09T02:59:23Z",
+ "updated": "2026-11-09T09:19:56Z",
+ "exp_id": "K_brats2024_gli_ded_t2f",
+ "name": "ded_t2f on brats2024_gli (seed 2026)",
+ "best": {
+  "val_dice": 0.474086800466983,
+  "val_dice_full": 0.474086800466983,
+  "val_dice_WT": 0.7690182437869508,
+  "val_dice_TC": 0.3510628704316292,
+  "val_dice_ET": 0.30217928718236886,
+  "val_dice_singles": 0.474086800466983,
+  "val_dice_min_subset": 0.474086800466983,
+  "val_n_subsets": 8.0,
+  "val_hd95": 34.25707633029041,
+  "val_dice_rot": 0.5688871678231343,
+  "epoch": 16
+ },
+ "xinput": {},
+ "config": {
+  "exp_id": "K_brats2024_gli_ded_t2f",
+  "name": "ded_t2f on brats2024_gli (seed 2026)",
+  "family": "baseline",
+  "parent_id": null,
+  "hypothesis_zh": "",
+  "hypothesis_en": "Dedicated subset model: small 3D U-Net trained on t2f only (10 000 iterations, informativeness I(s, r))",
+  "model": {
+   "name": "unet3d_aniso"
+  },
+  "data": {
+   "dataset": "brats2024_gli",
+   "mode": "kfam_resampled"
+  },
+  "train": {
+   "epochs": 20,
+   "lr": 0.0003,
+   "optimizer": "adamw",
+   "schedule": "cosine",
+   "seed": 2026
+  }
+ }
+}

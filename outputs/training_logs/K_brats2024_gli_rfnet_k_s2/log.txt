@@ -1,0 +1,90 @@
+[2026-11-10T18:41:05Z] datasets: train=837 val=135 (KFamDataset)
+[2026-11-10T18:41:05Z] model rfnet params=35.48M expects_tensor=True
+[2026-11-10T18:47:39Z] epoch 1/80 loss=19.5518 val=skipped  391.0s lr=1.00e-04
+[2026-11-10T18:54:09Z] epoch 2/80 loss=15.8734 val=skipped  390.1s lr=2.00e-04
+[2026-11-10T19:00:42Z] epoch 3/80 loss=11.1672 val=skipped  392.1s lr=3.00e-04
+[2026-11-10T19:16:50Z] epoch 4/80 loss=8.2996 val={'dice': 0.3959, 'dice_full': 0.5335, 'dice_WT': 0.7358, 'dice_TC': 0.4392, 'dice_ET': 0.4256, 'dice_singles': 0.2867, 'dice_min_subset': 0.2132, 'n_subsets': 15.0, 'hd95': 38.3385, 'dice_rot': 0.4246} * 967.0s lr=3.00e-04
+[2026-11-10T19:23:23Z] epoch 5/80 loss=7.0280 val=skipped  392.6s lr=3.00e-04
+[2026-11-10T19:29:58Z] epoch 6/80 loss=6.4277 val=skipped  394.7s lr=2.99e-04
+[2026-11-10T19:36:31Z] epoch 7/80 loss=6.1024 val=skipped  393.3s lr=2.98e-04
+[2026-11-10T19:52:31Z] epoch 8/80 loss=5.9435 val={'dice': 0.5117, 'dice_full': 0.6605, 'dice_WT': 0.8188, 'dice_TC': 0.5792, 'dice_ET': 0.5836, 'dice_singles': 0.3844, 'dice_min_subset': 0.3328, 'n_subsets': 15.0, 'hd95': 28.5764, 'dice_rot': 0.5317} * 959.2s lr=2.97e-04
+[2026-11-10T19:59:05Z] epoch 9/80 loss=5.7261 val=skipped  393.5s lr=2.96e-04
+[2026-11-10T20:05:39Z] epoch 10/80 loss=5.5747 val=skipped  393.9s lr=2.94e-04
+[2026-11-10T20:12:14Z] epoch 11/80 loss=5.4931 val=skipped  394.3s lr=2.92e-04
+[2026-11-10T20:28:13Z] epoch 12/80 loss=5.3898 val={'dice': 0.5317, 'dice_full': 0.6859, 'dice_WT': 0.8318, 'dice_TC': 0.6145, 'dice_ET': 0.6114, 'dice_singles': 0.4035, 'dice_min_subset': 0.306, 'n_subsets': 15.0, 'hd95': 19.4634, 'dice_rot': 0.5512} * 958.2s lr=2.90e-04
+[2026-11-10T20:34:48Z] epoch 13/80 loss=5.4229 val=skipped  394.4s lr=2.88e-04
+[2026-11-10T20:41:23Z] epoch 14/80 loss=5.3726 val=skipped  394.8s lr=2.85e-04
+[2026-11-10T20:48:00Z] epoch 15/80 loss=5.2431 val=skipped  396.4s lr=2.83e-04
+[2026-11-10T21:03:58Z] epoch 16/80 loss=5.2233 val={'dice': 0.5334, 'dice_full': 0.6698, 'dice_WT': 0.8467, 'dice_TC': 0.5835, 'dice_ET': 0.5792, 'dice_singles': 0.4317, 'dice_min_subset': 0.3574, 'n_subsets': 15.0, 'hd95': 23.9147, 'dice_rot': 0.5637} * 957.7s lr=2.80e-04
+[2026-11-10T21:10:33Z] epoch 17/80 loss=5.0890 val=skipped  394.7s lr=2.76e-04
+[2026-11-10T21:17:08Z] epoch 18/80 loss=5.1310 val=skipped  395.1s lr=2.73e-04
+[2026-11-10T21:23:44Z] epoch 19/80 loss=5.0107 val=skipped  395.0s lr=2.69e-04
+[2026-11-10T21:39:42Z] epoch 20/80 loss=5.0500 val={'dice': 0.5612, 'dice_full': 0.7033, 'dice_WT': 0.8472, 'dice_TC': 0.6239, 'dice_ET': 0.6386, 'dice_singles': 0.4492, 'dice_min_subset': 0.3832, 'n_subsets': 15.0, 'hd95': 16.8761, 'dice_rot': 0.5728} * 957.4s lr=2.66e-04
+[2026-11-10T21:46:18Z] epoch 21/80 loss=4.8877 val=skipped  395.8s lr=2.62e-04
+[2026-11-10T21:52:54Z] epoch 22/80 loss=4.9723 val=skipped  395.5s lr=2.58e-04
+[2026-11-10T21:59:30Z] epoch 23/80 loss=4.8652 val=skipped  395.3s lr=2.53e-04
+[2026-11-10T22:15:29Z] epoch 24/80 loss=4.8369 val={'dice': 0.5668, 'dice_full': 0.7236, 'dice_WT': 0.8628, 'dice_TC': 0.6489, 'dice_ET': 0.659, 'dice_singles': 0.4576, 'dice_min_subset': 0.3831, 'n_subsets': 15.0, 'hd95': 15.7474, 'dice_rot': 0.5884} * 958.4s lr=2.49e-04
+[2026-11-10T22:22:05Z] epoch 25/80 loss=4.8275 val=skipped  395.7s lr=2.44e-04
+[2026-11-10T22:28:41Z] epoch 26/80 loss=4.8304 val=skipped  395.8s lr=2.39e-04
+[2026-11-10T22:35:16Z] epoch 27/80 loss=4.7476 val=skipped  394.7s lr=2.34e-04
+[2026-11-10T22:51:16Z] epoch 28/80 loss=4.7169 val={'dice': 0.5688, 'dice_full': 0.7121, 'dice_WT': 0.8499, 'dice_TC': 0.6462, 'dice_ET': 0.6401, 'dice_singles': 0.4576, 'dice_min_subset': 0.4066, 'n_subsets': 15.0, 'hd95': 21.2773, 'dice_rot': 0.5955} * 959.3s lr=2.29e-04
+[2026-11-10T22:57:51Z] epoch 29/80 loss=4.6803 val=skipped  395.2s lr=2.24e-04
+[2026-11-10T23:04:28Z] epoch 30/80 loss=4.7280 val=skipped  395.9s lr=2.19e-04
+[2026-11-10T23:11:04Z] epoch 31/80 loss=4.5749 val=skipped  395.9s lr=2.13e-04
+[2026-11-10T23:27:03Z] epoch 32/80 loss=4.5919 val={'dice': 0.5728, 'dice_full': 0.7265, 'dice_WT': 0.8366, 'dice_TC': 0.6734, 'dice_ET': 0.6694, 'dice_singles': 0.461, 'dice_min_subset': 0.3918, 'n_subsets': 15.0, 'hd95': 14.1147, 'dice_rot': 0.608} * 958.9s lr=2.08e-04
+[2026-11-10T23:33:39Z] epoch 33/80 loss=4.5196 val=skipped  395.2s lr=2.02e-04
+[2026-11-10T23:40:15Z] epoch 34/80 loss=4.5904 val=skipped  396.2s lr=1.96e-04
+[2026-11-10T23:46:51Z] epoch 35/80 loss=4.5291 val=skipped  395.7s lr=1.90e-04
+[2026-11-11T00:02:50Z] epoch 36/80 loss=4.4622 val={'dice': 0.5934, 'dice_full': 0.7451, 'dice_WT': 0.8572, 'dice_TC': 0.6902, 'dice_ET': 0.6879, 'dice_singles': 0.4818, 'dice_min_subset': 0.4246, 'n_subsets': 15.0, 'hd95': 17.0786, 'dice_rot': 0.619} * 957.5s lr=1.85e-04
+[2026-11-11T00:09:26Z] epoch 37/80 loss=4.4702 val=skipped  395.7s lr=1.79e-04
+[2026-11-11T00:16:03Z] epoch 38/80 loss=4.4797 val=skipped  396.8s lr=1.73e-04
+[2026-11-11T00:22:40Z] epoch 39/80 loss=4.3850 val=skipped  397.0s lr=1.67e-04
+[2026-11-11T00:38:40Z] epoch 40/80 loss=4.4187 val={'dice': 0.5912, 'dice_full': 0.7209, 'dice_WT': 0.8574, 'dice_TC': 0.6534, 'dice_ET': 0.6519, 'dice_singles': 0.4911, 'dice_min_subset': 0.4345, 'n_subsets': 15.0, 'hd95': 21.6154, 'dice_rot': 0.6239}  959.7s lr=1.61e-04
+[2026-11-11T00:45:16Z] epoch 41/80 loss=4.3392 val=skipped  395.5s lr=1.55e-04
+[2026-11-11T00:51:52Z] epoch 42/80 loss=4.3765 val=skipped  395.5s lr=1.48e-04
+[2026-11-11T00:58:29Z] epoch 43/80 loss=4.3244 val=skipped  397.0s lr=1.42e-04
+[2026-11-11T01:14:30Z] epoch 44/80 loss=4.3561 val={'dice': 0.5917, 'dice_full': 0.7126, 'dice_WT': 0.8536, 'dice_TC': 0.644, 'dice_ET': 0.6401, 'dice_singles': 0.4984, 'dice_min_subset': 0.4287, 'n_subsets': 15.0, 'hd95': 22.1554, 'dice_rot': 0.6058}  960.4s lr=1.36e-04
+[2026-11-11T01:21:06Z] epoch 45/80 loss=4.2533 val=skipped  396.0s lr=1.30e-04
+[2026-11-11T01:27:44Z] epoch 46/80 loss=4.2450 val=skipped  397.1s lr=1.24e-04
+[2026-11-11T01:34:21Z] epoch 47/80 loss=4.2415 val=skipped  396.5s lr=1.18e-04
+[2026-11-11T01:50:21Z] epoch 48/80 loss=4.1561 val={'dice': 0.5951, 'dice_full': 0.7462, 'dice_WT': 0.8668, 'dice_TC': 0.6859, 'dice_ET': 0.6861, 'dice_singles': 0.4869, 'dice_min_subset': 0.435, 'n_subsets': 15.0, 'hd95': 21.1278, 'dice_rot': 0.612} * 959.7s lr=1.13e-04
+[2026-11-11T01:56:59Z] epoch 49/80 loss=4.2257 val=skipped  397.3s lr=1.07e-04
+[2026-11-11T02:03:36Z] epoch 50/80 loss=4.1465 val=skipped  396.6s lr=1.01e-04
+[2026-11-11T02:10:13Z] epoch 51/80 loss=4.0796 val=skipped  397.3s lr=9.54e-05
+[2026-11-11T02:26:14Z] epoch 52/80 loss=4.2373 val={'dice': 0.5955, 'dice_full': 0.7288, 'dice_WT': 0.8728, 'dice_TC': 0.6545, 'dice_ET': 0.6591, 'dice_singles': 0.5001, 'dice_min_subset': 0.4372, 'n_subsets': 15.0, 'hd95': 20.757, 'dice_rot': 0.6265} * 959.9s lr=8.98e-05
+[2026-11-11T02:32:52Z] epoch 53/80 loss=4.2219 val=skipped  397.5s lr=8.44e-05
+[2026-11-11T02:39:29Z] epoch 54/80 loss=4.0823 val=skipped  397.4s lr=7.90e-05
+[2026-11-11T02:46:07Z] epoch 55/80 loss=4.0791 val=skipped  397.0s lr=7.38e-05
+[2026-11-11T03:02:09Z] epoch 56/80 loss=3.9982 val={'dice': 0.5958, 'dice_full': 0.7382, 'dice_WT': 0.8689, 'dice_TC': 0.667, 'dice_ET': 0.6787, 'dice_singles': 0.5004, 'dice_min_subset': 0.4406, 'n_subsets': 15.0, 'hd95': 15.3244, 'dice_rot': 0.6309} * 961.5s lr=6.87e-05
+[2026-11-11T03:08:46Z] epoch 57/80 loss=3.9870 val=skipped  396.2s lr=6.37e-05
+[2026-11-11T03:15:23Z] epoch 58/80 loss=3.9492 val=skipped  397.4s lr=5.89e-05
+[2026-11-11T03:22:01Z] epoch 59/80 loss=3.9829 val=skipped  396.8s lr=5.43e-05
+[2026-11-11T03:38:00Z] epoch 60/80 loss=3.9976 val={'dice': 0.6052, 'dice_full': 0.7476, 'dice_WT': 0.8654, 'dice_TC': 0.6838, 'dice_ET': 0.6937, 'dice_singles': 0.5004, 'dice_min_subset': 0.4249, 'n_subsets': 15.0, 'hd95': 13.8784, 'dice_rot': 0.6396} * 959.1s lr=4.98e-05
+[2026-11-11T03:44:37Z] epoch 61/80 loss=4.0116 val=skipped  396.8s lr=4.54e-05
+[2026-11-11T03:51:49Z] epoch 62/80 loss=3.9460 val=skipped  398.5s lr=4.13e-05
+[2026-11-11T03:58:47Z] epoch 63/80 loss=3.9400 val=skipped  396.5s lr=3.73e-05
+[2026-11-11T04:14:48Z] epoch 64/80 loss=3.9663 val={'dice': 0.5984, 'dice_full': 0.726, 'dice_WT': 0.8704, 'dice_TC': 0.6518, 'dice_ET': 0.656, 'dice_singles': 0.5068, 'dice_min_subset': 0.4338, 'n_subsets': 15.0, 'hd95': 22.5407, 'dice_rot': 0.6429}  960.8s lr=3.35e-05
+[2026-11-11T04:21:27Z] epoch 65/80 loss=3.9284 val=skipped  398.2s lr=3.00e-05
+[2026-11-11T04:28:05Z] epoch 66/80 loss=3.8519 val=skipped  397.6s lr=2.66e-05
+[2026-11-11T04:34:43Z] epoch 67/80 loss=3.8941 val=skipped  398.1s lr=2.34e-05
+[2026-11-11T04:50:45Z] epoch 68/80 loss=3.8826 val={'dice': 0.5967, 'dice_full': 0.7263, 'dice_WT': 0.8714, 'dice_TC': 0.6514, 'dice_ET': 0.656, 'dice_singles': 0.5043, 'dice_min_subset': 0.4362, 'n_subsets': 15.0, 'hd95': 22.1914, 'dice_rot': 0.637}  961.7s lr=2.04e-05
+[2026-11-11T04:57:23Z] epoch 69/80 loss=3.9048 val=skipped  397.1s lr=1.77e-05
+[2026-11-11T05:04:01Z] epoch 70/80 loss=3.8665 val=skipped  397.8s lr=1.52e-05
+[2026-11-11T05:10:39Z] epoch 71/80 loss=3.9433 val=skipped  397.7s lr=1.29e-05
+[2026-11-11T05:26:39Z] epoch 72/80 loss=3.8583 val={'dice': 0.5943, 'dice_full': 0.7213, 'dice_WT': 0.8705, 'dice_TC': 0.6437, 'dice_ET': 0.6496, 'dice_singles': 0.5043, 'dice_min_subset': 0.4437, 'n_subsets': 15.0, 'hd95': 22.5255, 'dice_rot': 0.6284}  959.6s lr=1.08e-05
+[2026-11-11T05:33:18Z] epoch 73/80 loss=3.8327 val=skipped  398.9s lr=9.02e-06
+[2026-11-11T05:39:57Z] epoch 74/80 loss=3.8279 val=skipped  398.9s lr=7.43e-06
+[2026-11-11T05:46:36Z] epoch 75/80 loss=3.8033 val=skipped  398.1s lr=6.08e-06
+[2026-11-11T06:02:36Z] epoch 76/80 loss=3.8421 val={'dice': 0.5978, 'dice_full': 0.7255, 'dice_WT': 0.8711, 'dice_TC': 0.6498, 'dice_ET': 0.6556, 'dice_singles': 0.5084, 'dice_min_subset': 0.441, 'n_subsets': 15.0, 'hd95': 22.1612, 'dice_rot': 0.6357}  959.6s lr=4.97e-06
+[2026-11-11T06:09:13Z] epoch 77/80 loss=3.8297 val=skipped  397.1s lr=4.11e-06
+[2026-11-11T06:15:51Z] epoch 78/80 loss=3.9039 val=skipped  397.4s lr=3.49e-06
+[2026-11-11T06:23:11Z] epoch 79/80 loss=3.8323 val=skipped  397.5s lr=3.12e-06
+[2026-11-11T06:40:02Z] epoch 80/80 loss=3.8373 val={'dice': 0.5977, 'dice_full': 0.7244, 'dice_WT': 0.8713, 'dice_TC': 0.6481, 'dice_ET': 0.6538, 'dice_singles': 0.5073, 'dice_min_subset': 0.4401, 'n_subsets': 15.0, 'hd95': 22.167, 'dice_rot': 0.6372}  959.5s lr=3.00e-06
+[2026-11-11T06:40:02Z] early stopping: no improvement of val_dice for 20 epochs
+[2026-11-11T06:40:20Z] training done. best={'val_dice': 0.6052294224548742, 'val_dice_full': 0.7476267692206413, 'val_dice_WT': 0.8654090663266597, 'val_dice_TC': 0.6838200811034351, 'val_dice_ET': 0.6936511602318292, 'val_dice_singles': 0.5003593665447038, 'val_dice_min_subset': 0.4248785994045688, 'val_n_subsets': 15.0, 'val_hd95': 13.878448382029802, 'val_dice_rot': 0.6396265526170931, 'epoch': 60}
+[2026-11-11T11:14:14Z] datasets: train=837 val=135 (KFamDataset)
+[2026-11-11T11:14:14Z] model rfnet params=35.48M expects_tensor=True
+[2026-11-11T11:15:45Z] datasets: train=837 val=135 (KFamDataset)
+[2026-11-11T11:15:45Z] model rfnet params=35.48M expects_tensor=True
+[2026-11-11T11:16:14Z] datasets: train=837 val=135 (KFamDataset)
+[2026-11-11T11:16:15Z] model rfnet params=35.48M expects_tensor=True

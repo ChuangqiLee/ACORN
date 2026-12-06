@@ -1,0 +1,46 @@
+{
+ "state": "done",
+ "epoch": 64,
+ "total_epochs": 80,
+ "started": "2026-11-09T21:23:08Z",
+ "updated": "2026-11-10T07:31:19Z",
+ "early_stopped": true,
+ "exp_id": "K_brats2024_gli_rfnet_k",
+ "name": "rfnet_k on brats2024_gli (seed 2026)",
+ "best": {
+  "val_dice": 0.6007862370231278,
+  "val_dice_full": 0.7475935161574684,
+  "val_dice_WT": 0.853127081447841,
+  "val_dice_TC": 0.6916999311267459,
+  "val_dice_ET": 0.6979535358978184,
+  "val_dice_singles": 0.49499283256845683,
+  "val_dice_min_subset": 0.4272861890601487,
+  "val_n_subsets": 15.0,
+  "val_hd95": 10.586856576073188,
+  "val_dice_rot": 0.6345145926901734,
+  "epoch": 44
+ },
+ "xinput": {},
+ "config": {
+  "exp_id": "K_brats2024_gli_rfnet_k",
+  "name": "rfnet_k on brats2024_gli (seed 2026)",
+  "family": "baseline",
+  "parent_id": null,
+  "hypothesis_zh": "",
+  "hypothesis_en": "RFNet (region-aware fusion; PRM over the dataset classes) with its native random-subset regime",
+  "model": {
+   "name": "rfnet"
+  },
+  "data": {
+   "dataset": "brats2024_gli",
+   "mode": "kfam_resampled"
+  },
+  "train": {
+   "epochs": 80,
+   "lr": 0.0003,
+   "optimizer": "adamw",
+   "schedule": "cosine",
+   "seed": 2026
+  }
+ }
+}

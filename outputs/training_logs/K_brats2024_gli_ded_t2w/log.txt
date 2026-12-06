@@ -1,0 +1,25 @@
+[2026-11-08T21:36:13Z] datasets: train=837 val=135 (KFamDataset)
+[2026-11-08T21:36:13Z] model unet3d_aniso params=5.65M expects_tensor=True
+[2026-11-08T21:39:10Z] epoch 1/20 loss=1.6454 val=skipped  79.2s lr=1.00e-04
+[2026-11-08T21:41:08Z] epoch 2/20 loss=1.4603 val=skipped  78.5s lr=2.00e-04
+[2026-11-08T21:43:09Z] epoch 3/20 loss=1.2413 val=skipped  80.6s lr=3.00e-04
+[2026-11-08T21:46:15Z] epoch 4/20 loss=1.0167 val={'dice': 0.3114, 'dice_full': 0.3114, 'dice_WT': 0.5932, 'dice_TC': 0.1897, 'dice_ET': 0.1512, 'dice_singles': 0.3114, 'dice_min_subset': 0.3114, 'n_subsets': 8.0, 'hd95': 41.5246, 'dice_rot': 0.4146} * 107.0s lr=2.97e-04
+[2026-11-08T21:48:20Z] epoch 5/20 loss=0.8604 val=skipped  83.4s lr=2.90e-04
+[2026-11-08T21:50:25Z] epoch 6/20 loss=0.7624 val=skipped  83.6s lr=2.78e-04
+[2026-11-08T21:53:37Z] epoch 7/20 loss=0.7062 val=skipped  82.6s lr=2.61e-04
+[2026-11-08T21:56:21Z] epoch 8/20 loss=0.6642 val={'dice': 0.3728, 'dice_full': 0.3728, 'dice_WT': 0.6507, 'dice_TC': 0.2514, 'dice_ET': 0.2162, 'dice_singles': 0.3728, 'dice_min_subset': 0.3728, 'n_subsets': 8.0, 'hd95': 34.1409, 'dice_rot': 0.4752} * 106.0s lr=2.41e-04
+[2026-11-08T21:58:23Z] epoch 9/20 loss=0.6464 val=skipped  82.6s lr=2.18e-04
+[2026-11-08T22:00:27Z] epoch 10/20 loss=0.6387 val=skipped  82.8s lr=1.92e-04
+[2026-11-08T22:02:29Z] epoch 11/20 loss=0.6226 val=skipped  82.0s lr=1.65e-04
+[2026-11-08T22:05:00Z] epoch 12/20 loss=0.6113 val={'dice': 0.3917, 'dice_full': 0.3917, 'dice_WT': 0.661, 'dice_TC': 0.2762, 'dice_ET': 0.2381, 'dice_singles': 0.3917, 'dice_min_subset': 0.3917, 'n_subsets': 8.0, 'hd95': 34.2399, 'dice_rot': 0.4894} * 106.1s lr=1.38e-04
+[2026-11-08T22:07:02Z] epoch 13/20 loss=0.5947 val=skipped  82.7s lr=1.11e-04
+[2026-11-08T22:09:05Z] epoch 14/20 loss=0.5939 val=skipped  83.1s lr=8.53e-05
+[2026-11-08T22:11:46Z] epoch 15/20 loss=0.5846 val=skipped  82.0s lr=6.20e-05
+[2026-11-08T22:15:46Z] epoch 16/20 loss=0.5607 val={'dice': 0.4055, 'dice_full': 0.4055, 'dice_WT': 0.7098, 'dice_TC': 0.2735, 'dice_ET': 0.2333, 'dice_singles': 0.4055, 'dice_min_subset': 0.4055, 'n_subsets': 8.0, 'hd95': 33.2418, 'dice_rot': 0.5038} * 100.3s lr=4.18e-05
+[2026-11-08T22:17:46Z] epoch 17/20 loss=0.5660 val=skipped  80.0s lr=2.52e-05
+[2026-11-08T22:19:41Z] epoch 18/20 loss=0.5620 val=skipped  82.2s lr=1.30e-05
+[2026-11-08T22:21:49Z] epoch 19/20 loss=0.5581 val=skipped  82.5s lr=5.53e-06
+[2026-11-08T22:25:21Z] epoch 20/20 loss=0.5583 val={'dice': 0.4142, 'dice_full': 0.4142, 'dice_WT': 0.725, 'dice_TC': 0.2792, 'dice_ET': 0.2384, 'dice_singles': 0.4142, 'dice_min_subset': 0.4142, 'n_subsets': 8.0, 'hd95': 30.7313, 'dice_rot': 0.5058} * 103.0s lr=3.00e-06
+[2026-11-08T22:25:49Z] training done. best={'val_dice': 0.414216993434302, 'val_dice_full': 0.414216993434302, 'val_dice_WT': 0.7250103161028627, 'val_dice_TC': 0.2791937001787262, 'val_dice_ET': 0.2384469640213171, 'val_dice_singles': 0.414216993434302, 'val_dice_min_subset': 0.414216993434302, 'val_n_subsets': 8.0, 'val_hd95': 30.731326121687772, 'val_dice_rot': 0.505750819463302, 'epoch': 20}
+[2026-11-09T07:08:50Z] datasets: train=837 val=135 (KFamDataset)
+[2026-11-09T07:08:51Z] model unet3d_aniso params=5.65M expects_tensor=True
