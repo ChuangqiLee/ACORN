@@ -1,0 +1,110 @@
+{
+ "subsets": {
+  "K4": 15,
+  "K3": 7
+ },
+ "degrade_synthetic_ball": {
+  "native_3.0mm": {
+   "shape": [
+    26,
+    96,
+    90
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    3.0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "exact_reslice": true,
+   "vol_rel_err": -0.0,
+   "centroid_err_mm": 0.005
+  },
+  "axial_5.0mm": {
+   "shape": [
+    14,
+    96,
+    90
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    5.0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "exact_reslice": true,
+   "vol_rel_err": 0.0,
+   "centroid_err_mm": 0.157
+  },
+  "coronal_4.0mm": {
+   "shape": [
+    20,
+    80,
+    90
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    4.5
+   ],
+   "normal": [
+    -0.0,
+    1.0,
+    -0.0
+   ],
+   "exact_reslice": true,
+   "vol_rel_err": -0.0,
+   "centroid_err_mm": 0.193
+  },
+  "sagittal_6.0mm": {
+   "shape": [
+    14,
+    80,
+    96
+   ],
+   "spacing": [
+    1.0,
+    1.0,
+    6.0
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "exact_reslice": true,
+   "vol_rel_err": -0.0,
+   "centroid_err_mm": 0.601
+  },
+  "axial_5.0mm_tilt": {
+   "shape": [
+    19,
+    73,
+    60
+   ],
+   "spacing": [
+    1.5,
+    1.5,
+    5.0
+   ],
+   "normal": [
+    0.0,
+    -0.208,
+    0.978
+   ],
+   "exact_reslice": false,
+   "vol_rel_err": -0.0029,
+   "centroid_err_mm": 0.225
+  }
+ },
+ "coronal_1mm_is_permutation": true,
+ "resample_rotated_vol_rel_err": -0.0
+}

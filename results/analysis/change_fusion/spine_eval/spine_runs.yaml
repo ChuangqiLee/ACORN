@@ -1,0 +1,30 @@
+# The BraTS 2024 GLI runs whose test-role evaluations the change-fusion analysis reads (frozen/confirm_rule_c.py:
+# MULTI, EXTRA, wanted()).
+# run: tier   (tier 1 = the six any-subset systems; tier 2 = reported without a test)
+K_brats2024_gli_acorn_k: 1
+K_brats2024_gli_acorn_k_s2: 1
+K_brats2024_gli_rfnet_k: 1
+K_brats2024_gli_rfnet_k_s2: 1
+K_brats2024_gli_mmformer_k: 1
+K_brats2024_gli_mmformer_k_s2: 1
+K_brats2024_gli_hemis_k: 1
+K_brats2024_gli_hemis_k_s2: 1
+K_brats2024_gli_unet_k: 1
+K_brats2024_gli_unet_k_s2: 1
+K_brats2024_gli_dynunet_k: 1
+K_brats2024_gli_unet_k_full: 2
+K_brats2024_gli_ded_t1n: 2
+K_brats2024_gli_ded_t1c: 2
+K_brats2024_gli_ded_t2w: 2
+K_brats2024_gli_ded_t2f: 2
+K_brats2024_gli_ded_t1n-t1c: 2
+K_brats2024_gli_ded_t1n-t2w: 2
+K_brats2024_gli_ded_t1n-t2f: 2
+K_brats2024_gli_ded_t1c-t2w: 2
+K_brats2024_gli_ded_t1c-t2f: 2
+K_brats2024_gli_ded_t2w-t2f: 2
+K_brats2024_gli_ded_t1n-t1c-t2w: 2
+K_brats2024_gli_ded_t1n-t1c-t2f: 2
+K_brats2024_gli_ded_t1n-t2w-t2f: 2
+K_brats2024_gli_ded_t1c-t2w-t2f: 2
+K_brats2024_gli_ded_t1n-t1c-t2w-t2f: 2
