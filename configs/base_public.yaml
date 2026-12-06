@@ -1,0 +1,58 @@
+# Base config of the K-family public-dataset experiments. Every configs/exp/K_<dataset>_<method>.yaml sets
+# `base: configs/base_public.yaml`.
+# Uniform budget for every method: AdamW 3e-4, wd 1e-5, cosine with 3 warm-up epochs, min lr ratio 0.01, grad clip 1,
+# bf16, batch 2, 500 iterations per epoch (BraTS 80 epochs = 40 000 iterations); validation every 4 epochs = 2 000
+# iterations on the fixed subset train.val_case_ids (set in every K config), checkpoint = best val_dice (mean over all
+# 2^K - 1 subsets of the mean-region Dice), early stop after 20 epochs = 5 validations; no pretraining.
+# The data keys are those of anvs.data.public_multimodal.kfam_dataset.build_dataset plus the engine keys p_fg /
+# train_split / val_split (stripped by anvs.train.kfam_build_dataset).
+exp_id: null
+name: null
+family: baseline
+parent_id: null
+hypothesis_zh: ""
+hypothesis_en: ""
+gpu: null
+extra_imports: []
+model:
+  name: null
+  params: {}
+  size_divisor: null
+data:
+  dataset: null           # e.g. brats2024_gli
+  mode: kfam_native       # kfam_native (list models: tandem_k) | kfam_resampled (tensor models)
+  split_version: v2       # splits v2: train / calib / val / test
+  train_split: train
+  val_split: val
+  batch_size: 2
+  patch: null             # tensor models: engine training crop (Z, H, W) + sliding-window inference
+  p_fg: 0.67
+  sw_overlap: 0.5
+  num_workers: 8
+loss:
+  name: null
+  params: {}
+train:
+  epochs: 80
+  iters_per_epoch: 500
+  lr: 3.0e-4
+  optimizer: adamw
+  weight_decay: 1.0e-5
+  schedule: cosine
+  warmup_epochs: 3
+  min_lr_ratio: 0.01
+  grad_clip: 1.0
+  amp: true
+  amp_dtype: bf16
+  early_stop_patience: 20
+  monitor: val_dice
+  val_every: 4
+  val_max_cases: null
+  inplane_patch: null
+  log_every: 10
+  seed: 2026
+  deterministic: false
+  cpu_threads: 4
+eval:
+  protocols: []           # filled per dataset (BraTS: coreg, thick5, unaligned)
+  ssn_samples: 16
